@@ -1,0 +1,30 @@
+# ── Saída de compilação do .NET ──
+bin/
+obj/
+
+# Executável publicado (distribua pela aba "Releases" do GitHub, não pelo repositório)
+publish/
+*.exe
+
+# ── Visual Studio / Rider / VS Code ──
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+# ── Arquivos temporários ──
+*.part
+*.log
+*.tmp
+TestResults/
+
+# ── Relatórios gerados pelo app (podem conter dados do seu PC) ──
+drivers_*.csv
+
+# ── Sistema operacional ──
+Thumbs.db
+Desktop.ini
+.DS_Store
